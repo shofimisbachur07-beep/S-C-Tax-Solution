@@ -3,13 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mitra Pajak Indonesia | Konsultan Pajak Terpercaya</title>
+    <title>S&amp;C Tax Solution | Konsultan Pajak Tuban</title>
     <meta
       name="description"
-      content="Jasa konsultan pajak profesional untuk perorangan dan perusahaan: SPT Tahunan, PPN, PPh, Coretax, pemeriksaan & keberatan pajak."
+      content="S&amp;C Tax Solution - Konsultan pajak resmi di Tuban untuk perorangan dan perusahaan: SPT Tahunan, PPN, PPh, Coretax, pemeriksaan & keberatan pajak."
     />
+    <link rel="icon" href="logo.jpg" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <style>
@@ -19,10 +20,14 @@
         box-sizing: border-box;
       }
       :root {
-        --primary: #0b3d91;
-        --secondary: #f5a623;
-        --dark: #1a1a2e;
-        --light: #f4f7fc;
+        --primary: #1b2a4e;
+        --secondary: #c98b6b;
+        --secondary-dark: #a96d50;
+        --dark: #111a33;
+        --light: #f6f3f1;
+      }
+      html {
+        scroll-behavior: smooth;
       }
       body {
         font-family: "Poppins", sans-serif;
@@ -41,9 +46,13 @@
       section {
         padding: 80px 0;
       }
+      h1,
+      h2.title {
+        font-family: "Playfair Display", serif;
+      }
       h2.title {
         text-align: center;
-        font-size: 2rem;
+        font-size: 2.2rem;
         color: var(--primary);
         margin-bottom: 10px;
       }
@@ -64,16 +73,15 @@
         color: #fff;
       }
       .btn-primary:hover {
-        background: #d88b0f;
+        background: var(--secondary-dark);
       }
       .btn-outline {
-        border: 2px solid #fff;
+        border: 2px solid var(--secondary);
         color: #fff;
         margin-left: 10px;
       }
       .btn-outline:hover {
-        background: #fff;
-        color: var(--primary);
+        background: var(--secondary);
       }
 
       /* Navbar */
@@ -81,8 +89,8 @@
         position: fixed;
         width: 100%;
         top: 0;
-        background: #fff;
-        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        background: var(--primary);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
         z-index: 100;
       }
       nav {
@@ -92,9 +100,20 @@
         height: 70px;
       }
       .logo {
-        font-size: 1.4rem;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-family: "Playfair Display", serif;
+        font-size: 1.3rem;
         font-weight: 700;
-        color: var(--primary);
+        color: #fff;
+      }
+      .logo img {
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 2px solid var(--secondary);
       }
       .logo span {
         color: var(--secondary);
@@ -103,6 +122,7 @@
         display: flex;
         list-style: none;
         gap: 28px;
+        color: #fff;
       }
       nav ul a:hover {
         color: var(--secondary);
@@ -113,21 +133,31 @@
         cursor: pointer;
         background: none;
         border: none;
+        color: #fff;
       }
 
       /* Hero */
       .hero {
         background:
-          linear-gradient(rgba(11, 61, 145, 0.85), rgba(11, 61, 145, 0.85)),
+          linear-gradient(rgba(27, 42, 78, 0.92), rgba(27, 42, 78, 0.92)),
           url("https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1600")
             center/cover;
         color: #fff;
-        padding: 180px 0 120px;
+        padding: 150px 0 100px;
         text-align: center;
+      }
+      .hero-logo {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 3px solid var(--secondary);
+        margin-bottom: 20px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
       }
       .hero h1 {
         font-size: 2.8rem;
-        margin-bottom: 20px;
+        margin-bottom: 15px;
       }
       .hero p {
         font-size: 1.1rem;
@@ -138,23 +168,24 @@
       /* Stats */
       .stats {
         background: var(--light);
-        padding: 50px 0;
-      }
-      .stats-grid {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
+        padding: 45px 0;
         text-align: center;
-        gap: 20px;
       }
       .stats h3 {
-        font-size: 2.2rem;
+        font-size: 2.6rem;
+        color: var(--secondary);
+        line-height: 1.2;
+      }
+      .stats p {
+        font-size: 1.1rem;
+        font-weight: 500;
         color: var(--primary);
       }
 
       /* Cards */
       .grid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
         gap: 25px;
       }
       .card {
@@ -186,7 +217,7 @@
         gap: 50px;
         align-items: center;
       }
-      .about img {
+      .about-img {
         width: 100%;
         border-radius: 12px;
       }
@@ -194,8 +225,27 @@
         list-style: none;
         margin-top: 20px;
       }
-      .about li {
+      .about ul li {
         margin-bottom: 10px;
+      }
+      .kompetensi {
+        margin-top: 25px;
+        background: #fff;
+        padding: 20px 25px;
+        border-radius: 12px;
+        border-left: 5px solid var(--secondary);
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+      }
+      .kompetensi h4 {
+        color: var(--primary);
+        margin-bottom: 10px;
+      }
+      .kompetensi ol {
+        padding-left: 20px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4px 25px;
+        font-size: 0.92rem;
       }
 
       /* Pricing */
@@ -208,6 +258,11 @@
         color: var(--secondary);
         margin: 15px 0;
       }
+      .price .amount small {
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: #777;
+      }
       .price ul {
         list-style: none;
         margin-bottom: 25px;
@@ -219,23 +274,38 @@
       .price.featured {
         border: 3px solid var(--secondary);
       }
+      .price-note {
+        text-align: center;
+        margin-top: 25px;
+        color: #777;
+        font-size: 0.9rem;
+      }
 
-      /* Testimonial */
-      .testi {
+      /* Cara Kerja */
+      .steps {
         background: var(--primary);
         color: #fff;
       }
-      .testi h2.title,
-      .testi p.subtitle {
+      .steps h2.title,
+      .steps p.subtitle {
         color: #fff;
       }
-      .testi .card {
+      .steps .card {
         color: #333;
+        text-align: center;
       }
-      .testi .name {
-        margin-top: 15px;
-        font-weight: 600;
-        color: var(--primary);
+      .step-num {
+        width: 50px;
+        height: 50px;
+        margin: 0 auto 15px;
+        border-radius: 50%;
+        background: var(--secondary);
+        color: #fff;
+        font-size: 1.4rem;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
       }
 
       /* FAQ */
@@ -251,6 +321,7 @@
         font-weight: 600;
         display: flex;
         justify-content: space-between;
+        color: var(--primary);
       }
       .faq-a {
         max-height: 0;
@@ -272,6 +343,12 @@
         grid-template-columns: 1fr 1fr;
         gap: 40px;
       }
+      .contact-info p {
+        margin-bottom: 10px;
+      }
+      .contact-info a:hover {
+        color: var(--secondary);
+      }
       form input,
       form select,
       form textarea {
@@ -286,6 +363,8 @@
         border: none;
         cursor: pointer;
         width: 100%;
+        font-family: inherit;
+        font-size: 1rem;
       }
 
       footer {
@@ -293,6 +372,10 @@
         color: #ccc;
         text-align: center;
         padding: 25px 0;
+        font-size: 0.9rem;
+      }
+      footer span {
+        color: var(--secondary);
       }
 
       .wa-float {
@@ -318,7 +401,7 @@
           top: 70px;
           left: 0;
           width: 100%;
-          background: #fff;
+          background: var(--primary);
           flex-direction: column;
           padding: 20px;
           text-align: center;
@@ -329,16 +412,23 @@
         .menu-toggle {
           display: block;
         }
+        .logo {
+          font-size: 1.05rem;
+        }
+        .logo img {
+          width: 42px;
+          height: 42px;
+        }
+        .hero-logo {
+          width: 120px;
+          height: 120px;
+        }
         .hero h1 {
           font-size: 2rem;
         }
-        .stats-grid,
         .about-wrap,
-        .contact-wrap {
-          grid-template-columns: 1fr 1fr;
-        }
-        .about-wrap,
-        .contact-wrap {
+        .contact-wrap,
+        .kompetensi ol {
           grid-template-columns: 1fr;
         }
         .btn-outline {
@@ -352,7 +442,10 @@
     <header>
       <div class="container">
         <nav>
-          <a href="#" class="logo">Mitra<span>Pajak</span></a>
+          <a href="#home" class="logo">
+            <img src="logo.jpg" alt="Logo S&amp;C Tax Solution" />
+            S&amp;C <span>Tax Solution</span>
+          </a>
           <button class="menu-toggle" id="menuToggle">☰</button>
           <ul id="navMenu">
             <li><a href="#home">Beranda</a></li>
@@ -369,10 +462,11 @@
     <!-- Hero -->
     <section class="hero" id="home">
       <div class="container">
-        <h1>Solusi Pajak Tepat, Bisnis Tenang</h1>
+        <img src="logo.jpg" alt="Logo S&amp;C Tax Solution" class="hero-logo" />
+        <h1>S&amp;C Tax Solution</h1>
         <p>
-          Konsultan pajak bersertifikat yang membantu perorangan dan perusahaan
-          patuh pajak, efisien, dan bebas risiko sanksi.
+          Solusi pajak tepat, bisnis tenang. Kami membantu perorangan dan
+          perusahaan patuh pajak dan efisien.
         </p>
         <a href="#kontak" class="btn btn-primary">Konsultasi Gratis</a>
         <a href="#layanan" class="btn btn-outline">Lihat Layanan</a>
@@ -381,11 +475,9 @@
 
     <!-- Stats -->
     <div class="stats">
-      <div class="container stats-grid">
-        <div><h3>10+</h3><p>Tahun Pengalaman</p></div>
-        <div><h3>500+</h3><p>Klien Puas</p></div>
-        <div><h3>1.200+</h3><p>SPT Dilaporkan</p></div>
-        <div><h3>98%</h3><p>Kasus Berhasil</p></div>
+      <div class="container">
+        <h3>5+</h3>
+        <p>Tahun Pengalaman di Bidang Perpajakan</p>
       </div>
     </div>
 
@@ -408,7 +500,7 @@
           <div class="card">
             <div class="icon">⚖️</div>
             <h3>Pemeriksaan & Keberatan</h3>
-            <p>Pendampingan pemeriksaan, keberatan, banding hingga Pengadilan Pajak.</p>
+            <p>Pendampingan pemeriksaan, keberatan, hingga banding pajak.</p>
           </div>
           <div class="card">
             <div class="icon">📊</div>
@@ -433,22 +525,41 @@
     <section class="about" id="tentang">
       <div class="container about-wrap">
         <img
+          class="about-img"
           src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800"
-          alt="Tim Konsultan Pajak"
+          alt="Tim S&amp;C Tax Solution"
         />
         <div>
           <h2 class="title" style="text-align: left">Tentang Kami</h2>
           <p>
-            Mitra Pajak Indonesia adalah firma konsultan pajak yang didukung tim
-            bersertifikat Brevet A, B, C dan berizin resmi dari Kementerian
-            Keuangan.
+            S&amp;C Tax Solution adalah konsultan pajak resmi yang berpengalaman
+            lebih dari 5 tahun di bidang perpajakan. Kami siap membantu
+            kebutuhan pajak pribadi maupun usaha Anda secara profesional.
           </p>
           <ul>
-            <li>✅ Konsultan berizin resmi (Izin Kuasa Hukum Pajak)</li>
+            <li>✅ Memiliki Kartu Izin Konsultan Pajak resmi</li>
+            <li>✅ Memiliki Surat Keterangan Kompetensi Tingkat C</li>
+            <li>✅ Memiliki Izin Kuasa Hukum Pajak</li>
+            <li>✅ Berpengalaman 5+ tahun di bidang perpajakan</li>
             <li>✅ Kerahasiaan data klien terjamin</li>
-            <li>✅ Harga transparan tanpa biaya tersembunyi</li>
             <li>✅ Respon cepat via WhatsApp</li>
           </ul>
+
+          <div class="kompetensi">
+            <h4>🎓 Kompetensi Tingkat C yang Telah Diujikan:</h4>
+            <ol>
+              <li>PPh Badan &amp; SPT PPh Badan (Transaksi Internasional)</li>
+              <li>Pajak Internasional</li>
+              <li>PPh Potong/Pungut</li>
+              <li>Akuntansi Perpajakan</li>
+              <li>PPh Badan &amp; SPT PPh Badan (Badan Dalam Negeri)</li>
+              <li>KUP, PPSP, PP</li>
+              <li>PPN &amp; SPT PPN</li>
+              <li>PBB-P5L</li>
+              <li>PPh Orang Pribadi &amp; SPT PPh OP</li>
+              <li>Bea Meterai</li>
+            </ol>
+          </div>
         </div>
       </div>
     </section>
@@ -461,7 +572,7 @@
         <div class="grid">
           <div class="card price">
             <h3>Personal</h3>
-            <div class="amount">Rp250rb</div>
+            <div class="amount"><small>Mulai</small> Rp250rb</div>
             <ul>
               <li>SPT Tahunan Orang Pribadi</li>
               <li>Konsultasi via WhatsApp</li>
@@ -471,7 +582,9 @@
           </div>
           <div class="card price featured">
             <h3>UMKM</h3>
-            <div class="amount">Rp1,5jt<small>/bln</small></div>
+            <div class="amount">
+              <small>Mulai</small> Rp1,5jt<small>/bln</small>
+            </div>
             <ul>
               <li>PPh & PPN Bulanan</li>
               <li>Pembukuan sederhana</li>
@@ -490,26 +603,38 @@
             <a href="#kontak" class="btn btn-primary">Konsultasi</a>
           </div>
         </div>
+        <p class="price-note">
+          *Biaya akhir menyesuaikan tingkat kerumitan kasus. Konsultasi awal
+          gratis.
+        </p>
       </div>
     </section>
 
-    <!-- Testimoni -->
-    <section class="testi">
+    <!-- Cara Kerja -->
+    <section class="steps">
       <div class="container">
-        <h2 class="title">Apa Kata Klien</h2>
-        <p class="subtitle">Kepercayaan klien adalah prioritas kami</p>
+        <h2 class="title">Cara Kerja Kami</h2>
+        <p class="subtitle">Mudah, cepat, dan transparan</p>
         <div class="grid">
           <div class="card">
-            <p>"Pelayanan cepat dan profesional. SPT perusahaan kami beres tepat waktu."</p>
-            <p class="name">— Budi S., Direktur PT Maju Jaya</p>
+            <div class="step-num">1</div>
+            <h3>Konsultasi Gratis</h3>
+            <p>Hubungi kami via WhatsApp dan ceritakan kebutuhan pajak Anda.</p>
           </div>
           <div class="card">
-            <p>"Sangat membantu saat pemeriksaan pajak. Penjelasannya mudah dipahami."</p>
-            <p class="name">— Rina A., Pemilik UMKM</p>
+            <div class="step-num">2</div>
+            <h3>Kirim Dokumen</h3>
+            <p>Kami berikan daftar dokumen yang perlu disiapkan.</p>
           </div>
           <div class="card">
-            <p>"Harga terjangkau, hasil memuaskan. Sangat direkomendasikan!"</p>
-            <p class="name">— Andi W., Freelancer</p>
+            <div class="step-num">3</div>
+            <h3>Kami Proses</h3>
+            <p>Kami menghitung, menyiapkan, dan memeriksa laporan pajak.</p>
+          </div>
+          <div class="card">
+            <div class="step-num">4</div>
+            <h3>Selesai</h3>
+            <p>Laporan terkirim dan Anda menerima bukti lapor resmi.</p>
           </div>
         </div>
       </div>
@@ -529,21 +654,27 @@
         </div>
         <div class="faq-item">
           <div class="faq-q">Apakah konsultasi pertama gratis? <span>+</span></div>
+          <div class="faq-a">Ya, konsultasi awal gratis via WhatsApp.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Berapa biaya jasanya? <span>+</span></div>
           <div class="faq-a">
-            Ya, konsultasi awal 30 menit gratis via WhatsApp atau Zoom.
+            Biaya menyesuaikan jenis layanan dan tingkat kerumitan kasus.
+            Hubungi kami untuk penawaran yang sesuai kebutuhan Anda.
           </div>
         </div>
         <div class="faq-item">
           <div class="faq-q">Apakah bisa dilayani secara online? <span>+</span></div>
           <div class="faq-a">
-            Bisa. Kami melayani klien di seluruh Indonesia secara online.
+            Bisa. Kami melayani klien di Tuban dan seluruh Indonesia secara
+            online.
           </div>
         </div>
         <div class="faq-item">
           <div class="faq-q">Dokumen apa saja yang diperlukan? <span>+</span></div>
           <div class="faq-a">
             Umumnya NPWP/NIK, bukti potong, laporan keuangan, dan data harta.
-            Tim kami akan memberikan checklist lengkap.
+            Kami akan memberikan checklist lengkap.
           </div>
         </div>
       </div>
@@ -555,14 +686,27 @@
         <h2 class="title">Hubungi Kami</h2>
         <p class="subtitle">Konsultasikan masalah pajak Anda sekarang</p>
         <div class="contact-wrap">
-          <div>
-            <p>📍 Jl. Sudirman No. 123, Jakarta Pusat</p>
-            <p>📞 0812-3456-7890</p>
-            <p>✉️ info@mitrapajak.co.id</p>
+          <div class="contact-info">
+            <p>
+              📍 RT 04 RW 04 Kuthi, Bogorejo, Kec. Merakurak, Kabupaten Tuban,
+              Jawa Timur 62355
+            </p>
+            <p>
+              📞
+              <a href="https://wa.me/62881080549572" target="_blank"
+                >0881-0805-49572 (WhatsApp)</a
+              >
+            </p>
+            <p>
+              ✉️
+              <a href="mailto:snctaxsolution@gmail.com"
+                >snctaxsolution@gmail.com</a
+              >
+            </p>
             <p>🕘 Senin–Jumat, 08.00–17.00 WIB</p>
             <br />
             <iframe
-              src="https://maps.google.com/maps?q=Jakarta&output=embed"
+              src="https://maps.google.com/maps?q=Bogorejo%2C%20Merakurak%2C%20Tuban&output=embed"
               width="100%"
               height="250"
               style="border: 0; border-radius: 12px"
@@ -578,9 +722,15 @@
               <option>PPN & PPh Bulanan</option>
               <option>Pemeriksaan & Keberatan</option>
               <option>Perencanaan Pajak</option>
+              <option>Pendirian Usaha & NPWP</option>
               <option>Pembukuan</option>
             </select>
-            <textarea id="pesan" rows="5" placeholder="Pesan Anda" required></textarea>
+            <textarea
+              id="pesan"
+              rows="5"
+              placeholder="Pesan Anda"
+              required
+            ></textarea>
             <button type="submit" class="btn btn-primary">
               Kirim via WhatsApp
             </button>
@@ -590,21 +740,26 @@
     </section>
 
     <footer>
-      <p>© 2026 Mitra Pajak Indonesia. All rights reserved.</p>
+      <p>© 2026 <span>S&amp;C Tax Solution</span>. All rights reserved.</p>
+      <p>Kuthi, Bogorejo, Merakurak, Tuban, Jawa Timur</p>
     </footer>
 
-    <a href="https://wa.me/6281234567890" class="wa-float" target="_blank">💬</a>
+    <a href="https://wa.me/62881080549572" class="wa-float" target="_blank"
+      >💬</a
+    >
 
     <script>
-      // Menu mobile
-      document.getElementById("menuToggle").onclick = () =>
-        document.getElementById("navMenu").classList.toggle("show");
+      const WA_NUMBER = "62881080549572";
 
-      document.querySelectorAll("#navMenu a").forEach((a) =>
-        a.addEventListener("click", () =>
-          document.getElementById("navMenu").classList.remove("show")
-        )
-      );
+      // Menu mobile
+      const navMenu = document.getElementById("navMenu");
+      document.getElementById("menuToggle").onclick = () =>
+        navMenu.classList.toggle("show");
+      document
+        .querySelectorAll("#navMenu a")
+        .forEach((a) =>
+          a.addEventListener("click", () => navMenu.classList.remove("show"))
+        );
 
       // FAQ accordion
       document.querySelectorAll(".faq-q").forEach((q) =>
@@ -626,8 +781,10 @@
         const email = document.getElementById("email").value;
         const layanan = document.getElementById("layanan-select").value;
         const pesan = document.getElementById("pesan").value;
-        const text = `Halo Mitra Pajak,%0ANama: ${nama}%0AEmail: ${email}%0ALayanan: ${layanan}%0APesan: ${pesan}`;
-        window.open(`https://wa.me/6281234567890?text=${text}`, "_blank");
+        const text = encodeURIComponent(
+          `Halo S&C Tax Solution,\nNama: ${nama}\nEmail: ${email}\nLayanan: ${layanan}\nPesan: ${pesan}`
+        );
+        window.open(`https://wa.me/${WA_NUMBER}?text=${text}`, "_blank");
       });
     </script>
   </body>
