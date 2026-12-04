@@ -6,11 +6,11 @@
     <title>Konsultan Pajak Tuban | S&amp;C Tax Solution</title>
     <meta
       name="description"
-      content="Konsultan Pajak Tuban resmi dan berizin. S&amp;C Tax Solution melayani SPT Tahunan, PPN, PPh, Coretax, pembukuan, pemeriksaan & keberatan pajak di Tuban, Jawa Timur. Konsultasi gratis via WhatsApp."
+      content="Konsultan Pajak Tuban resmi dan berizin. S&amp;C Tax Solution melayani SPT Tahunan, PPN, PPh, Coretax, SP2DK, pemeriksaan & keberatan pajak, serta laporan keuangan di Tuban, Jawa Timur. Konsultasi gratis via WhatsApp."
     />
     <meta
       name="keywords"
-      content="konsultan pajak tuban, jasa pajak tuban, konsultan pajak merakurak, jasa lapor SPT tuban, konsultan pajak jawa timur"
+      content="konsultan pajak tuban, jasa pajak tuban, konsultan pajak merakurak, jasa lapor SPT tuban, SP2DK tuban, konsultan pajak jawa timur, laporan keuangan tuban"
     />
     <meta name="robots" content="index, follow" />
     <link
@@ -211,21 +211,38 @@
         color: var(--secondary);
       }
 
-      /* Stats */
+      /* Stats / Keunggulan */
       .stats {
         background: var(--light);
-        padding: 45px 0;
-        text-align: center;
+        padding: 50px 0;
       }
-      .stats h3 {
-        font-size: 2.6rem;
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+      }
+      .stat-box {
+        background: #fff;
+        padding: 28px 22px;
+        border-radius: 12px;
+        text-align: center;
+        border-top: 4px solid var(--secondary);
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+      }
+      .stat-box h3 {
+        font-size: 2.2rem;
         color: var(--secondary);
         line-height: 1.2;
+        margin-bottom: 8px;
       }
-      .stats p {
+      .stat-box h4 {
         font-size: 1.1rem;
-        font-weight: 500;
         color: var(--primary);
+        margin-bottom: 6px;
+      }
+      .stat-box p {
+        font-size: 0.95rem;
+        color: #555;
       }
 
       /* Cards */
@@ -472,6 +489,7 @@
         .hero h1 {
           font-size: 2rem;
         }
+        .stats-grid,
         .about-wrap,
         .contact-wrap,
         .kompetensi ol {
@@ -489,10 +507,15 @@
       <div class="container">
         <nav>
           <a href="#home" class="logo">
-            <img src="logo.jpg" alt="Logo S&amp;C Tax Solution Konsultan Pajak Tuban" />
+            <img
+              src="logo.jpg"
+              alt="Logo S&amp;C Tax Solution Konsultan Pajak Tuban"
+            />
             S&amp;C <span>Tax Solution</span>
           </a>
-          <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+          <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+            ☰
+          </button>
           <ul id="navMenu">
             <li><a href="#home">Beranda</a></li>
             <li><a href="#layanan">Layanan</a></li>
@@ -524,11 +547,30 @@
       </div>
     </section>
 
-    <!-- Stats -->
+    <!-- Keunggulan -->
     <div class="stats">
-      <div class="container">
-        <h3>5+</h3>
-        <p>Tahun Pengalaman di Bidang Perpajakan</p>
+      <div class="container stats-grid">
+        <div class="stat-box">
+          <h3>5+ Tahun</h3>
+          <h4>Pengalaman di Bidang Perpajakan</h4>
+          <p>Sudah lebih dari 5 tahun membantu urusan pajak klien.</p>
+        </div>
+        <div class="stat-box">
+          <h3>🔍</h3>
+          <h4>SP2DK, Pemeriksaan &amp; Keberatan</h4>
+          <p>
+            Berpengalaman mendampingi klien saat menerima surat SP2DK dari
+            kantor pajak, menjalani pemeriksaan, sampai mengajukan keberatan.
+          </p>
+        </div>
+        <div class="stat-box">
+          <h3>📊</h3>
+          <h4>Laporan Keuangan</h4>
+          <p>
+            Berpengalaman menyusun laporan keuangan untuk berbagai jenis usaha,
+            dari UMKM sampai perusahaan.
+          </p>
+        </div>
       </div>
     </div>
 
@@ -552,8 +594,11 @@
           </div>
           <div class="card">
             <div class="icon">⚖️</div>
-            <h3>Pemeriksaan & Keberatan</h3>
-            <p>Pendampingan pemeriksaan, keberatan, hingga banding pajak.</p>
+            <h3>SP2DK, Pemeriksaan & Keberatan</h3>
+            <p>
+              Pendampingan saat menerima SP2DK, pemeriksaan, keberatan, hingga
+              banding pajak.
+            </p>
           </div>
           <div class="card">
             <div class="icon">📊</div>
@@ -567,7 +612,7 @@
           </div>
           <div class="card">
             <div class="icon">📚</div>
-            <h3>Pembukuan & Akuntansi</h3>
+            <h3>Pembukuan & Laporan Keuangan</h3>
             <p>Laporan keuangan rapi sesuai standar akuntansi Indonesia.</p>
           </div>
         </div>
@@ -595,6 +640,8 @@
             <li>✅ Memiliki Surat Keterangan Kompetensi Tingkat C</li>
             <li>✅ Memiliki Izin Kuasa Hukum Pajak</li>
             <li>✅ Berpengalaman 5+ tahun di bidang perpajakan</li>
+            <li>✅ Berpengalaman menangani SP2DK, pemeriksaan, dan keberatan</li>
+            <li>✅ Berpengalaman menyusun laporan keuangan berbagai jenis usaha</li>
             <li>✅ Kerahasiaan data klien terjamin</li>
             <li>✅ Respon cepat via WhatsApp</li>
           </ul>
@@ -652,7 +699,7 @@
             <ul>
               <li>Full tax compliance</li>
               <li>Tax planning & review</li>
-              <li>Pendampingan pemeriksaan</li>
+              <li>Pendampingan SP2DK & pemeriksaan</li>
             </ul>
             <a href="#kontak" class="btn btn-primary">Konsultasi</a>
           </div>
@@ -704,6 +751,16 @@
           <div class="faq-a">
             Orang Pribadi paling lambat 31 Maret, sedangkan Badan paling lambat
             30 April setiap tahunnya.
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">
+            Saya menerima surat SP2DK, apa yang harus dilakukan? <span>+</span>
+          </div>
+          <div class="faq-a">
+            Jangan panik. SP2DK adalah surat dari kantor pajak yang meminta
+            penjelasan atas data Anda. Hubungi kami, dan kami bantu menyiapkan
+            tanggapan yang tepat.
           </div>
         </div>
         <div class="faq-item">
@@ -777,10 +834,10 @@
               <option value="">-- Pilih Layanan --</option>
               <option>SPT Tahunan</option>
               <option>PPN & PPh Bulanan</option>
-              <option>Pemeriksaan & Keberatan</option>
+              <option>SP2DK, Pemeriksaan & Keberatan</option>
               <option>Perencanaan Pajak</option>
               <option>Pendirian Usaha & NPWP</option>
-              <option>Pembukuan</option>
+              <option>Pembukuan & Laporan Keuangan</option>
             </select>
             <textarea
               id="pesan"
